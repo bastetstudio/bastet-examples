@@ -53,3 +53,22 @@ A 50 second vertical explainer made with Claude and Bastet Studio, with no recor
 - Format inspired by [a YouTube Short by AgenticWorld11](https://www.youtube.com/shorts/CWzBig3S78E); the script and graphics are our own.
 - Startup times from GitHub's move of the Copilot runtime to Rust, as reported by [InfoQ](https://infoq.com/news/2026/10/github-copilot-rust-migration).
 - Music: "Soft Pulse", which comes with Bastet Studio.
+
+## anacraft one window
+
+A 35 second product video for [anacraft](https://anacraft.dev), a terminal dashboard for Google Analytics 4: watch a site, switch, get its tag again, create a new one.
+
+- Voxel animations built from native layers, with no video overlays: each block, the pickaxe, the sky tiles and the end card's chart columns are SVG overlays that slide, roll and fade. Move, retime or delete them one by one.
+- Narration (Eric voice) with boxed captions, word-by-word titles and two zooms.
+- The terminal footage is rendered from the app's own output, with made-up sites and numbers.
+
+**Open it in Bastet Studio:** download [anacraft-one-window.zip](https://github.com/bastetstudio/bastet-examples/releases/download/anacraft-one-window/anacraft-one-window.zip), unzip it, and open `anacraft one window.screenforge`.
+
+**Watch:** [anacraft-one-window.mp4](https://github.com/bastetstudio/bastet-examples/releases/download/anacraft-one-window/anacraft-one-window.mp4).
+
+Needs version 0.1.76 or later for the Roll effect. Older versions open it, but the blocks and the pickaxe do not roll.
+
+### Credits
+
+- The blocks and the pickaxe are original art. Not affiliated with Minecraft, Mojang or Microsoft.
+- Music: "Clean Motion", which comes with Bastet Studio.
